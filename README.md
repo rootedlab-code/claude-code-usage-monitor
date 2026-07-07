@@ -21,7 +21,6 @@
 > is unchanged.
 
 ---
-
 ## Why
 
 Claude Code (Pro / Max 5x / Max 20x) limits aren't a flat monthly bill — they're
